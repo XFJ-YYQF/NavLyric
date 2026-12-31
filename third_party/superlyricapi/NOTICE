@@ -1,0 +1,2 @@
+Vendored from https://github.com/HChenX/SuperLyricApi (legacy 3.x interface), LGPL-2.1-or-later.
+Modified: removed androidx annotations; rewrote pattern-matching instanceof for Java 8.
